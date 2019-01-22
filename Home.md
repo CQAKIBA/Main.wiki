@@ -1,2 +1,3 @@
 Welcome to the Main wiki!  
-[[test]]
+[[マイクピン配置 ICOM]]
+[[マイクピン配置 YAESU]]
