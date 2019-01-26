@@ -1,6 +1,6 @@
 # test
 
-|image1|text1|
+|text1|image1|
 |---------|----------|
-|てすと|てすと|
-![エビフライトライアングル](http://i.imgur.com/Jjwsc.jpg "サンプル")
+|てすと|![エビフライトライアングル](http://i.imgur.com/Jjwsc.jpg "サンプル")|
+
